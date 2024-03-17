@@ -8,6 +8,6 @@ Team members:
 
 
 Links:
-* Deliverable
+* [Deliverable](https://github.com/Egiraldol/KitchenStore/wiki/Deliverable)
 * Programming style guide
 * Coding rules
