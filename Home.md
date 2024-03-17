@@ -1,5 +1,3 @@
-# Principal page
-
 App description (placeholder)
 
 
