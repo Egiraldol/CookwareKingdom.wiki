@@ -1,7 +1,7 @@
 ### Team identity:
 
-### Definitive verbal model
+### Definitive verbal model:
 
-### Class diagram
+### Class diagram:
 
-### Arquitecture diagram
+### Arquitecture diagram:
