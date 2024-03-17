@@ -1,3 +1,0 @@
-# Deliverable(s):
-
-PlaceHolder
