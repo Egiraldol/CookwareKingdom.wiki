@@ -1,4 +1,4 @@
-#Installation:
+# Installation:
     composer require laravel/pint --dev
-#Runing Pint:
+# Runing Pint:
     ./vendor/bin/pint
