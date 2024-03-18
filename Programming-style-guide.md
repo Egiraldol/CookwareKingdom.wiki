@@ -28,3 +28,6 @@ or
 
     ./vendor/bin/pint --dirty
 
+## Source:
+
+[Laravel Pint](https://laravel.com/docs/11.x/releases)
