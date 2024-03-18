@@ -1,6 +1,4 @@
-A web app for a kitchen store called CookWareKingdom where customers can not only buy their 
-kitchen items, but also receive recommended recipes based on said items.
-Developed by Royal Sharks.
+A new web application called CookWareKingdom, developed by Royal Sharks, allows customers to purchase kitchen items while simultaneously receiving recommended recipes based on the purchased items.
 
 Team members:
 * Esteban Giraldo Llano
