@@ -18,3 +18,4 @@ Cookware Kingdom
 ![KitchenStoreClassDiagram](https://github.com/Egiraldol/CookwareKingdom/assets/104527878/ebb90268-47fb-467c-baf2-461e89b851f7)
 
 ## Architecture diagram:
+![CookwareKingdomAchitectureDiagram](https://github.com/Egiraldol/CookwareKingdom/assets/104527878/994086e3-ba16-4c79-b7b5-2c7e0e56036a)
