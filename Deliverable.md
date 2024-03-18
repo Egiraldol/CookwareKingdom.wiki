@@ -10,9 +10,9 @@ Royal Shark
 Cookware Kingdom
 
 ### Store Logo:
+![CookWareKingdomLogo](https://github.com/Egiraldol/CookwareKingdom/assets/104527878/133c5d6f-b649-4bb7-8295-d90254c029a0)
 
 ## Definitive verbal model:
-![CookWareKingdomLogoTrasnparent](https://github.com/Egiraldol/CookwareKingdom/assets/104527878/8fe44718-a799-42ac-803b-1661bad88112)
 
 ## Class diagram:
 ![KitchenStoreClassDiagram](https://github.com/Egiraldol/CookwareKingdom/assets/104527878/ebb90268-47fb-467c-baf2-461e89b851f7)
