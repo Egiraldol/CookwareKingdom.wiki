@@ -14,7 +14,7 @@ Cookware Kingdom
 
 # Definitive verbal model:
 
-## Introduction:
+### Introduction:
 CookWareKingdom by Royal Sharks is a user-friendly web application where customers can purchase kitchen items and receive recommended recipes based on their purchases, making cooking more convenient and enjoyable for users.
 
 
