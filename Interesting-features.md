@@ -4,4 +4,7 @@ We implemented three different filters:
 2. Sort by best rated
 3. Sort by best selling
 
+These three start on the index page for products
+resources\views\product\index.blade.php
+
 We also implemented a PDF functionality
