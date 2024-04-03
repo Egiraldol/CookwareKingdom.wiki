@@ -1,3 +1,5 @@
+[Home](https://github.com/Egiraldol/CookwareKingdom/wiki)
+
 # Routes:
 - Use the “Router for the simple controller” route method
 - Routes will only be responsible for invoking controller methods
