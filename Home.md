@@ -11,3 +11,4 @@ CookWareKingdom by Royal Sharks is a user-friendly web app where customers can b
 * [Coding rules](https://github.com/Egiraldol/KitchenStore/wiki/Coding-rules)
 * [Definitive Verbal Model](https://github.com/Egiraldol/CookwareKingdom/wiki/Definitive-Verbal-Model)
 * [Interesting features](https://github.com/Egiraldol/CookwareKingdom/wiki/Interesting-features)
+* [Screenshots](https://github.com/Egiraldol/CookwareKingdom/wiki/Screenshots)
