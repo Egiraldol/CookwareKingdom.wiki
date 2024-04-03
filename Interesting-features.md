@@ -8,5 +8,3 @@ These three start on the index page for products
 resources\views\product\index.blade.php
 
 4. Random recipes on home page
-
-We also implemented a PDF functionality
