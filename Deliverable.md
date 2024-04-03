@@ -70,7 +70,8 @@ Assessment of customer satisfaction through surveys and feedback.
 CookWareKingdom by Royal Sharks has the potential to transform how customers purchase kitchen items and plan their meals. With a focus on high-quality software development and exceptional user experience, we are committed to delivering an application that adds significant value to our users' lives.
 
 # Class diagram:
-![KitchenStoreClassDiagram](https://github.com/Egiraldol/CookwareKingdom/assets/104527878/ebb90268-47fb-467c-baf2-461e89b851f7)
+![KitchenStore drawio (2)](https://github.com/Egiraldol/CookwareKingdom/assets/104235522/e051a5a9-f245-4dba-9dd3-080c4530ab01)
+
 
 # Architecture diagram:
 ![CookwareKingdomAchitectureDiagram](https://github.com/Egiraldol/CookwareKingdom/assets/104527878/994086e3-ba16-4c79-b7b5-2c7e0e56036a)
