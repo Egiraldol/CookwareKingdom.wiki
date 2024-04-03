@@ -1,3 +1,5 @@
+[Home](https://github.com/Egiraldol/CookwareKingdom/wiki)
+
 # Team identity:
 
 ## Team Name:
