@@ -1,3 +1,5 @@
+[Home](https://github.com/Egiraldol/CookwareKingdom/wiki)
+
 We implemented three different filters:
 
 1. Sort by newest
