@@ -1,5 +1,8 @@
 Laravel Pint is a PHP code style fixer that has been developed for those who prefer minimalism in their coding. Pint is built on top of PHP-CS-Fixer, which ensures that your code style remains organized and consistent.By default, Pint does not require any configuration and will fix code style issues in your code by following Laravel's opinionated coding style.
 
+# When to run?
+    Laravel Pint must be used every time before a commit to any branch
+
 # Installation:
 
     composer require laravel/pint --dev
