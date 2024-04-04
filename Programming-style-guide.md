@@ -2,7 +2,7 @@ Laravel Pint is a PHP code style fixer that has been developed for those who pre
 
 # When to run?
 
-Laravel Pint should always be used before committing to any branch
+Laravel Pint should always be used before committing to any branch regardless of how good you think your code is.
 
 # Installation:
 
