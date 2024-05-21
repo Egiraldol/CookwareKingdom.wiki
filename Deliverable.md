@@ -79,7 +79,7 @@ CookWareKingdom by Royal Sharks has the potential to transform how customers pur
 ![ArchitectureDiagram](https://github.com/Egiraldol/CookwareKingdom/assets/104527878/511f8909-5a6c-4631-8aa9-87381c6a9397)
 ![AarchitectureDiagramRelations](https://github.com/Egiraldol/CookwareKingdom/assets/104527878/20c51301-30db-40a5-b837-c07f082ef1c4)
 
-#New Architecture diagram:
+# New Architecture diagram:
 
 ![ArchitectureDiagram2.0](https://github.com/Egiraldol/CookwareKingdom/assets/104527878/1a9b74c8-5bd1-4e36-be51-7a697c94e5c8)
 
